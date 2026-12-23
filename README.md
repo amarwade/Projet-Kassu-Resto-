@@ -1,25 +1,39 @@
-Kassu Resto 🍽️
+# Kassu Resto 🍽️
 
-Bienvenue dans **Kassu Resto**, une application en langage **C** permettant de passer des commandes dans un restaurant virtuel. Ce petit programme en ligne de commande vous affiche un menu, enregistre vos choix, calcule le temps d’attente et affiche un récapitulatif de la commande.
+Programme en langage C qui simule la prise de commande dans un restaurant : il affiche la carte, enregistre les plats choisis, estime le temps d'attente et affiche le bilan de la commande.
 
-📋 Fonctionnalités
+Projet de fin de module d'algorithmique, première année.
 
-- Affichage d’un menu avec entrées, plats de résistance et desserts
-- Possibilité de faire plusieurs choix dans une même commande
-- Estimation du temps d’attente (5 minutes par plat)
-- Affichage du bilan de la commande
-- Possibilité de refaire une nouvelle commande après la première
+## Aperçu
 
-💡 Exemple d'utilisation
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/captures/menu.webp" alt="Carte du restaurant avec entrées, plats de résistance et desserts, et choix d'un premier plat" width="100%"><br><sub>La carte et le choix d'un plat</sub></td>
+<td width="50%" valign="top"><img src="docs/captures/bilan.webp" alt="Bilan d'une commande de trois plats avec un temps d'attente de 15 minutes" width="100%"><br><sub>Le bilan de la commande et le temps d'attente</sub></td>
+</tr>
+</table>
 
-Lors du lancement du programme, l'utilisateur est accueilli par un menu. Il peut choisir plusieurs plats, et décider ensuite de refaire une commande.
+## Fonctionnalités
+
+- Carte en trois parties : entrées, plats de résistance et desserts, avec leurs prix
+- Plusieurs plats dans une même commande, avec contrôle du numéro saisi
+- Estimation du temps d'attente : 5 minutes par plat
+- Bilan de la commande, plats listés dans l'ordre où ils ont été choisis
+- Possibilité d'enchaîner une nouvelle commande, numérotée
+
+## Compiler et lancer
+
+Avec GCC (MinGW sous Windows, ou Linux/macOS) :
 
 ```bash
-**********************BIENVENU A KASSU RESTO***********************
+gcc -o resto resto.c
+./resto
+```
 
-                        MENU DU RESTAURANT
-         ENTREE                             PRIX
-1)Salade                                     2000
-2)Akara                                      1000
-...
-choississez un numero parmi les numeros ci dessus
+Sous Windows, le programme compilé s'appelle `resto.exe`. On peut aussi ouvrir `resto.c` dans Code::Blocks et lancer *Build and run*.
+
+## Notions utilisées
+
+- Entrées et sorties formatées (`printf`, `scanf`)
+- Tableau pour mémoriser les plats commandés
+- Boucles, `switch` et comparaison de chaînes (`strcasecmp`)
